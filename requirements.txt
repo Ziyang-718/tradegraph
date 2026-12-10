@@ -1,0 +1,6 @@
+relate-db==1.6.0        # embedded graph database (Relate by Neo4j)
+mcp>=2.0,<3             # MCP server for AI agents (python -m tradegraph mcp)
+cryptography>=46,<49    # pulled in by mcp; 49+ ships no Intel-Mac (x86_64) wheels
+neo4j-viz>=1.14         # optional: interactive HTML evidence graphs (risk --html)
+python-dotenv>=1.0      # optional: reads .env (a built-in fallback parser exists)
+pytest>=8               # tests

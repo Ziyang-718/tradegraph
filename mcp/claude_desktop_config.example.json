@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tradegraph": {
+      "command": "/ABSOLUTE/PATH/TO/tradegraph/.venv/bin/python",
+      "args": ["-m", "tradegraph", "mcp"],
+      "cwd": "/ABSOLUTE/PATH/TO/tradegraph"
+    }
+  }
+}

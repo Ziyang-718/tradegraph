@@ -1,0 +1,103 @@
+{
+  "_note": "SYNTHETIC demo data. Every buyer below is a fictional company invented for this demo (synthetic=true in the graph). Their 'declared_links' simulate what a buyer states on a KYC form; the real parties they point to are taken from OpenSanctions, but the relationships themselves are fictional and say nothing about those real parties.",
+  "inquiries": [
+    {
+      "id": "INQ-001",
+      "received_at": "2026-12-01T09:12:00Z",
+      "subject": "RFQ: 2,000 DIN-rail terminal blocks",
+      "message": "We are a machine builder in Stuttgart and need 2,000 DIN-rail terminal blocks for control cabinets, delivery to our plant in Germany.",
+      "hs4": "8536",
+      "ship_to": "DE",
+      "quantity": "2,000 pcs",
+      "value_usd": 18000,
+      "buyer": {
+        "id": "SYN-B001",
+        "name": "Nordlicht Automation GmbH",
+        "schema": "Company",
+        "countries": ["de"],
+        "sector": "Industrial automation",
+        "declared_links": []
+      }
+    },
+    {
+      "id": "INQ-002",
+      "received_at": "2026-12-02T14:40:00Z",
+      "subject": "Urgent: microcontrollers and FPGAs",
+      "message": "Please quote 5,000 32-bit microcontrollers and 300 FPGAs, delivery to Zelenograd, Moscow. Payment via our partner bank.",
+      "hs4": "8542",
+      "ship_to": "RU",
+      "quantity": "5,300 pcs",
+      "value_usd": 240000,
+      "buyer": {
+        "id": "SYN-B002",
+        "name": "MPK Milandr Microelectronic Production Complex",
+        "schema": "Company",
+        "countries": ["ru"],
+        "sector": "Microelectronics",
+        "declared_links": []
+      }
+    },
+    {
+      "id": "INQ-003",
+      "received_at": "2026-12-03T08:05:00Z",
+      "subject": "Distributor order: integrated circuits for Almaty warehouse",
+      "message": "We are an electronics distributor in Almaty. Our main shareholder is a Russian radio-electronics group. We need 20,000 ICs (MCUs, ADCs) for stock.",
+      "hs4": "8542",
+      "ship_to": "KZ",
+      "quantity": "20,000 pcs",
+      "value_usd": 310000,
+      "buyer": {
+        "id": "SYN-B003",
+        "name": "Steppe Components LLP",
+        "schema": "Company",
+        "countries": ["kz"],
+        "sector": "Electronic components distribution",
+        "declared_links": [
+          {"type": "OWNS", "entity": "NK-Te3ZbC9t6KBGcnMT7S2Cg8", "direction": "in",
+           "role": "majority shareholder (declared on KYC form)",
+           "evidence": "Synthetic KYC form, section 4: beneficial owners"}
+        ]
+      }
+    },
+    {
+      "id": "INQ-004",
+      "received_at": "2026-12-04T11:30:00Z",
+      "subject": "Repeat order: ICs and capacitors for Yerevan",
+      "message": "New trading company in Yerevan, re-exporting to CIS customers. We need ICs and capacitors, mixed lot, fast delivery, prepayment possible.",
+      "hs4": "8542",
+      "ship_to": "AM",
+      "quantity": "mixed lot",
+      "value_usd": 95000,
+      "buyer": {
+        "id": "SYN-B004",
+        "name": "Ararat Trade Solutions LLC",
+        "schema": "Company",
+        "countries": ["am"],
+        "sector": "General trading",
+        "declared_links": []
+      }
+    },
+    {
+      "id": "INQ-005",
+      "received_at": "2026-12-05T16:20:00Z",
+      "subject": "Marine radar and AIS units for fleet refit",
+      "message": "Ship-management company in Dubai refitting six tankers. Need X-band marine radars and navigation units. Our shareholder is a Cyprus shipping holding.",
+      "hs4": "8526",
+      "ship_to": "AE",
+      "quantity": "6 sets",
+      "value_usd": 420000,
+      "buyer": {
+        "id": "SYN-B005",
+        "name": "Gulf Horizon Marine FZE",
+        "schema": "Company",
+        "countries": ["ae"],
+        "sector": "Ship management",
+        "declared_links": [
+          {"type": "OWNS", "entity": "NK-B95TF42hNDRBtmaRrW4wwp", "direction": "in",
+           "role": "100% shareholder (declared on KYC form)",
+           "evidence": "Synthetic KYC form, section 4: beneficial owners"}
+        ]
+      }
+    }
+  ]
+}

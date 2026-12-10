@@ -1,0 +1,225 @@
+{
+  "format_version": 9,
+  "next_node_id": 31215,
+  "next_rel_id": 119139,
+  "checkpoint_lsn": 121,
+  "commit_ts": 122,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-5603f50ab434a0822494871eca8f2555.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 31215,
+      "bytes": 16482606
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-cb3e6ace04af28d155cb2355195caa89.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 119139,
+      "bytes": 1885812
+    }
+  ],
+  "bytes_per_node": 432.4057653922556,
+  "bytes_per_rel": 15.828670712361191,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "country_iso",
+      "label": "Country",
+      "property": "iso2"
+    },
+    {
+      "name": "entity_embedding",
+      "label": "Entity",
+      "property": "embedding#VECTOR#entity_embedding"
+    },
+    {
+      "name": "entity_id",
+      "label": "Entity",
+      "property": "id"
+    },
+    {
+      "name": "entity_names",
+      "label": "Entity",
+      "property": "name,search_text#FULLTEXT#entity_names"
+    },
+    {
+      "name": "inquiry_id",
+      "label": "Inquiry",
+      "property": "id"
+    },
+    {
+      "name": "product_hs4",
+      "label": "Product",
+      "property": "hs4"
+    },
+    {
+      "name": "program_key",
+      "label": "Program",
+      "property": "key"
+    }
+  ],
+  "constraints": [],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "country_iso": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Country"
+        ],
+        "properties": [
+          "iso2"
+        ],
+        "with_properties": []
+      },
+      "entity_embedding": {
+        "kind": "Vector",
+        "relationship": false,
+        "labels": [
+          "Entity"
+        ],
+        "properties": [
+          "embedding"
+        ],
+        "with_properties": []
+      },
+      "entity_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Entity"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "entity_names": {
+        "kind": "Fulltext",
+        "relationship": false,
+        "labels": [
+          "Entity"
+        ],
+        "properties": [
+          "name",
+          "search_text"
+        ],
+        "with_properties": []
+      },
+      "inquiry_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Inquiry"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "product_hs4": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Product"
+        ],
+        "properties": [
+          "hs4"
+        ],
+        "with_properties": []
+      },
+      "program_key": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Program"
+        ],
+        "properties": [
+          "key"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "country_iso": {},
+      "entity_embedding": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "vector.default_search_expansion_factor": {
+              "t": "float",
+              "v": 3.0
+            },
+            "vector.dimensions": {
+              "t": "int",
+              "v": 256
+            },
+            "vector.hnsw.ef_construction": {
+              "t": "int",
+              "v": 100
+            },
+            "vector.hnsw.m": {
+              "t": "int",
+              "v": 16
+            },
+            "vector.quantization.type": {
+              "t": "string",
+              "v": "BINARY"
+            },
+            "vector.similarity_function": {
+              "t": "string",
+              "v": "COSINE"
+            }
+          }
+        }
+      },
+      "entity_id": {},
+      "entity_names": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "fulltext.analyzer": {
+              "t": "string",
+              "v": "standard-no-stop-words"
+            },
+            "fulltext.eventually_consistent": {
+              "t": "bool",
+              "v": false
+            }
+          }
+        }
+      },
+      "inquiry_id": {},
+      "product_hs4": {},
+      "program_key": {}
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}
